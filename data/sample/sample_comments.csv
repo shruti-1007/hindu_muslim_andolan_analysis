@@ -1,0 +1,6 @@
+comment_id,video_id,text,published_at,like_count
+demo_001,demo_video,"Peace and harmony between all communities in Nepal.",2024-01-01T10:00:00Z,12
+demo_002,demo_video,"This news report was poorly researched and misleading.",2024-01-01T11:30:00Z,3
+demo_003,demo_video,"The festival is held every year in the city.",2024-01-02T09:15:00Z,0
+demo_004,demo_video,"Great initiative, I hope people will unite.",2024-01-02T12:45:00Z,7
+demo_005,demo_video,"Everyone should stay calm and wait for the official statement.",2024-01-03T08:00:00Z,1

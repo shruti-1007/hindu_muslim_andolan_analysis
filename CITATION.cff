@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Hindu–Muslim Sentiment Analysis of Nepal-related YouTube Comments"
+type: software
+authors:
+  - family-names: "YOUR-LAST-NAME"
+    given-names: "YOUR-FIRST-NAME"
+repository-code: "https://github.com/YOUR-USERNAME/hindu-muslim-sentiment-analysis"
+license: MIT
+version: 0.1.0
+date-released: "2026-12-20"

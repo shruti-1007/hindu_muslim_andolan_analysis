@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Data: raw comments are NOT committed (privacy / YouTube ToS). See data/README.md
+data/raw/*
+data/annotated/*
+data/processed/*
+!data/raw/.gitkeep
+!data/annotated/.gitkeep
+!data/processed/.gitkeep
+*.csv
+!data/sample/*.csv
+
+# Model caches and secrets
+.cache/
+huggingface/
+.env
+*.key
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
